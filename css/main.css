@@ -11,7 +11,8 @@ html {
 
 body {
   margin: 0;
-  background: #1d2b1e;
+  background: #151515;
+
   color: #eeeeee;
 }
 
@@ -212,7 +213,7 @@ a {
   display: none;
 }
 .i-m-header-terms {
-  height: 56px;
+  height: 24px;
   background-color: transparent;
 }
 
@@ -232,7 +233,7 @@ a {
   letter-spacing: 0%;
   text-align: center;
   text-decoration: none;
-  color: #0e190f;
+  color: #eeeeee;
 }
 @media screen and (min-width: 1204px) {
   .i-m-navigation-img {
@@ -318,295 +319,180 @@ a {
   }
 }
 
-.i-m-home {
-  background: #0e190f;
-}
 .i-m-home-container {
   width: 375px;
-  height: 812px;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  background-image: url("/img/home/1.\ Home\ mob.png");
   margin: auto;
-  padding: 84px 16px 0px;
+  padding: 88px 16px 64px;
   margin: auto;
 }
-
-.i-m-home-div {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
+.i-m-home-name {
+  width: 343px;
+  height: 272px;
 }
-
+.i-m-home-name-two {
+  display: none;
+}
 .i-m-home-title {
   font-family: Barlow Semi Condensed;
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 40px;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
   leading-trim: NONE;
-  line-height: 130%;
-  letter-spacing: -1%;
+  line-height: 100%;
+  letter-spacing: 3%;
   text-align: center;
   text-transform: uppercase;
-  color: #b9d4ba;
-  text-shadow: 1px 2px 0px #5e8160;
+  padding: 40px 65px 16px;
 }
 
 .i-m-home-text {
   font-family: Barlow Semi Condensed;
   font-weight: 300;
   font-style: Light;
-  font-size: 14px;
+  font-size: 12px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
   text-align: center;
-  padding: 32px 4px 0;
+
+  padding: 0 15px 40px;
 }
-.i-m-home-list {
-  justify-content: center;
-  display: flex;
-  gap: 7px;
-}
-.i-m-home-item {
-  width: 80px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  align-items: center;
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 10px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  text-align: center;
-  text-transform: lowercase;
-}
-.i-m-home-img {
-  width: 24px;
-}
-.i-m-home-div-two {
-  gap: 16px;
-}
+
 .i-m-home-image {
-  box-shadow: 2px 2px 2px 0px #999cae4d;
-  width: 240px;
+  width: 220px;
+  height: 56px;
+
+  border-radius: 999px;
+  background: #eeeeee;
   margin: auto;
-  border-radius: 12px;
-  border-width: 1px;
-  margin-top: 40px;
   transition: all 0.3s ease-in-out;
 }
 
 .i-m-home-image:hover {
   transform: scale(1.1);
-  box-shadow: 0px 0px 14px 4px #1d2b1e inset;
+  background: #a0daef;
 }
 .i-m-home-text-two {
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
+  font-weight: 300;
+  font-style: Light;
   font-size: 10px;
   leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
+  line-height: 100%;
+  letter-spacing: 16%;
+  padding-top: 48px;
   text-align: center;
 }
 @media screen and (min-width: 1204px) {
   .i-m-home-container {
     width: 1440px;
-    height: 808px;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-image: url("/img/home/1.\ HOME.png");
     margin: auto;
-    padding: 144px 120px 120px 704px;
+    padding: 96px 120px 64px;
     margin: auto;
   }
-
-  .i-m-home-div {
-    display: flex;
-    flex-direction: row;
-    gap: 32px;
-    align-items: center;
-    margin-top: 48px;
+  .i-m-home-name {
+    display: none;
   }
-
+  .i-m-home-name-two {
+    display: block;
+    width: 1200px;
+    height: 160px;
+  }
   .i-m-home-title {
     font-family: Barlow Semi Condensed;
-    font-weight: 500;
-    font-style: Medium;
-    font-size: 64px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
     leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-align: center;
     text-transform: uppercase;
-    text-align: left;
+
+    padding: 64px 0px 16px;
   }
 
   .i-m-home-text {
     font-family: Barlow Semi Condensed;
     font-weight: 300;
     font-style: Light;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-    width: 372px;
-    text-align: left;
-
-    padding: 0;
-  }
-  .i-m-home-list {
-    justify-content: start;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .i-m-home-item {
-    width: 212px;
-
-    display: flex;
-    flex-direction: row;
-    gap: 12px;
-    align-items: center;
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
     font-size: 12px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-    text-transform: lowercase;
-  }
-
-  .i-m-home-div-two {
-    gap: 148px;
-    align-items: end;
-    height: 64px;
-  }
-
-  .i-m-home-text-two {
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 12px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-  }
-}
-.i-m-about {
-  background: #1d2b1e;
-}
-.i-m-about-container {
-  width: 375px;
-  padding: 64px 0px 56px;
-  margin: auto;
-}
-.i-m-about-title {
-  color: #b9d4ba;
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  text-align: center;
-  border-bottom: 1px solid #f4c23c80;
-  width: 375px;
-  padding: 8px 0;
-}
-.i-m-about-title-two {
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 28px;
-  leading-trim: NONE;
-  line-height: 130%;
-  letter-spacing: 0%;
-  text-align: center;
-  text-transform: uppercase;
-  padding: 56px 46px 40px;
-}
-.i-m-about-text {
-  color: #b9d4ba;
-  font-family: Barlow Semi Condensed;
-  font-weight: 300;
-  font-style: Light;
-  font-size: 20px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  text-align: center;
-  padding: 0 41px;
-}
-.i-m-about-text-div {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  padding: 32px 16px 0;
-  font-family: Barlow Semi Condensed;
-  font-weight: 300;
-  font-style: Light;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  text-align: center;
-}
-
-@media screen and (min-width: 1204px) {
-  .i-m-about-container {
-    width: 1440px;
-    padding: 64px 0px;
-  }
-  .i-m-about-title {
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 12px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-
-    width: 1440px;
-  }
-  .i-m-about-title-two {
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 32px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-    text-transform: uppercase;
-
-    padding: 56px 0px 48px;
-  }
-  .i-m-about-text {
-    font-family: Barlow Semi Condensed;
-    font-weight: 300;
-    font-style: Light;
-    font-size: 24px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
     text-align: center;
 
-    padding: 0 352px;
+    padding: 0 0px 32px;
   }
-  .i-m-about-text-div {
+
+  .i-m-home-text-two {
+    font-family: Barlow Semi Condensed;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 16%;
+
+    padding: 32px 0 64px;
+  }
+}
+
+.i-m-about-container {
+  width: 375px;
+  padding: 64px 20px;
+  margin: auto;
+}
+.i-m-about-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+.i-m-about-title {
+  font-family: Barlow Semi Condensed;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 64px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #d0a465;
+}
+.i-m-about-title-two {
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 32px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.i-m-about-text {
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: right;
+  padding-left: 72px;
+}
+@media screen and (min-width: 1204px) {
+  .i-m-about-container {
+    width: 1440px;
+    padding: 120px 124px;
+  }
+
+  .i-m-about-div {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 32px;
-    padding: 40px 233px 0;
+    gap: 84px;
+  }
+
+  .i-m-about-text {
     font-family: Barlow Semi Condensed;
     font-weight: 300;
     font-style: Light;
@@ -614,27 +500,38 @@ a {
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
+    text-align: right;
 
-    text-align: left;
+    padding-left: 0px;
   }
-}
-.i-m-why {
-  margin: auto;
-  background: #334934;
 }
 
 .i-m-why-container {
   width: 375px;
-  height: 715px;
+  height: 762px;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  background-image: url("/img/why/3.\ HOW\ TO\ PLAY\ mob.png");
+  background-image: url("/img/3\ CORE\ GAMEPLAY\ mob.png");
   margin: auto;
-  padding: 64px 0;
+  padding: 80px 20px 0;
+}
+.i-m-about-title-txt {
+  font-family: Barlow Semi Condensed;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 48px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #84b2b9;
+  text-align: center;
+}
+.i-m-why-lists {
+  display: none;
 }
 .i-m-why-list {
-  padding: 0px 20px 32px;
+  padding-top: 48px;
 }
 .i-m-why-lists {
   display: none;
@@ -644,78 +541,74 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  box-shadow: 0px 1px 2px 0px #5e8160;
-  background: #1d2b1e;
-  width: 240px;
-  height: 328px;
-  gap: 12px;
-  border-radius: 16px;
+  background: #3b3e4166;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  width: 270px;
+  height: 212px;
+
   padding-top: 32px;
   padding-right: 16px;
   padding-bottom: 32px;
   padding-left: 16px;
+  gap: 16px;
+  border-radius: 32px;
+}
+.i-m-why-text-bold {
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #c8c1bc;
+}
+
+.i-m-why-text {
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
   font-size: 16px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
   text-align: center;
-}
-.i-m-why-texts {
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 10px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 8%;
-  text-align: center;
-  padding: 0 52px;
+  color: #eeeeee;
 }
 
 @media screen and (min-width: 1204px) {
   .i-m-why-container {
     width: 1440px;
-    height: 700px;
+    height: 1233px;
 
-    background-image: url("/img/why/3.\ HOW\ TO\ PLAY.png");
-    margin: auto;
-    padding: 64px 0;
+    background-image: url("/img/3\ CORE\ GAMEPLAY.png");
+
+    padding: 80px 132px 0;
   }
-  .i-m-why-list {
-    display: none;
+  .i-m-about-title-txt {
+    font-family: Barlow Semi Condensed;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 64px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
   }
   .i-m-why-lists {
     display: flex;
     gap: 32px;
-    justify-content: center;
+    padding-top: 64px;
   }
+  .i-m-why-list {
+    display: none;
+  }
+
   .i-m-why-item {
     margin: 0;
-    padding: 32px 16px;
-    width: 240;
-    height: 328;
-    padding-top: 32px;
-    padding-right: 16px;
-    padding-bottom: 32px;
-    padding-left: 16px;
-    gap: 12px;
-    angle: 0 deg;
-    opacity: 1;
-    border-radius: 16px;
-  }
-  .i-m-why-texts {
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 12px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 8%;
-
-    padding: 40px 0 0px;
   }
 }
 
@@ -723,31 +616,360 @@ a {
   margin: auto;
 }
 .i-m-uniqueness-container {
-  padding: 64px 0px 54px;
+  padding: 64px 20px 0px;
   width: 375px;
+  height: 853px;
+  background-image: url("/img/4\ WHAT\ MAKES\ IT\ ADDICTIVE\ mob.png");
+
   margin: auto;
 }
-.i-m-about-text-uni {
-  padding-left: 26px;
-  padding-right: 26px;
-}
+
 .i-m-uniqueness-list {
-  padding: 40px 16px 0;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 17px;
+  padding-top: 56px;
+}
+.i-m-uniqueness-lists {
+  display: none;
 }
 .i-m-uniqueness-item {
-  width: 155.5px;
-  height: 109px;
+  margin: 0 8px;
+  border: 1px solid;
+
+  width: 250px;
+  height: 170px;
+  padding-top: 64px;
+  padding-right: 32px;
+  padding-bottom: 64px;
+  padding-left: 32px;
+  border: #3b3e41;
+  border-radius: 16px;
+  font-family: Barlow Semi Condensed;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+
+  background: linear-gradient(180deg, #010101 0%, #171717 100%);
 }
-.i-m-uniqueness-img {
-  width: 163px;
-  height: 182px;
+
+@media screen and (min-width: 1204px) {
+  .i-m-uniqueness-container {
+    padding: 120px;
+    width: 1440px;
+    height: 816px;
+    background-image: url("/img/4\ WHAT\ MAKES\ IT\ ADDICTIVE.png");
+
+    margin: auto;
+  }
+
+  .i-m-uniqueness-list {
+    display: none;
+  }
+  .i-m-uniqueness-lists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 64px;
+    width: 596px;
+  }
+  .i-m-uniqueness-item {
+    margin: 0;
+    width: 290px;
+    height: 200px;
+    border-radius: 16px;
+    padding: 77px;
+  }
 }
-.i-m-uniqueness-text-bold {
+
+.i-m-play {
+  margin: auto;
+}
+.i-m-play-container {
+  padding: 64px 20px 0px;
+  width: 375px;
+  height: 1030px;
+  background-image: url("/img/8\ PLAYER\ EXPERIENCE\ mob.png");
+
+  margin: auto;
+}
+
+.i-m-play-list {
+  padding-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: end;
+}
+
+.i-m-play-item {
+  border-radius: 16px;
+  border: 1px solid #3b3e41;
+
+  border-radius: 16px;
+
+  padding: 32px;
+
+  background: linear-gradient(180deg, #010101 0%, #171717 100%);
+}
+
+@media screen and (min-width: 1204px) {
+}
+.i-m-how-container {
+  margin: auto;
+  width: 375px;
+  height: 1054px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-image: url("/img/5\ VISUAL\ EXPERIENCE\ mob.png");
+  padding: 80px 0 0px;
+}
+.i-m-about-title-txts {
+  font-family: Barlow Semi Condensed;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 48px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #84b2b9;
+}
+.i-m-how-list {
+  color: #151515;
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+
+  padding: 72px 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.i-m-how-text {
+  width: 187px;
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+.i-m-how-text-two {
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: right;
+  width: 187px;
+  margin-left: auto;
+}
+.i-m-how-texts {
+  font-family: Barlow Semi Condensed;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #c8c1bc;
+  padding: 272px 24px 0;
+}
+@media screen and (min-width: 1204px) {
+  .i-m-how-container {
+    margin: auto;
+    width: 1440px;
+    height: 969px;
+
+    background-image: url("/img/5\ VISUAL\ EXPERIENCE.png");
+    padding: 80px 184px 0px;
+  }
+  .i-m-about-title-txts {
+    font-family: Barlow Semi Condensed;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 64px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .i-m-how-list {
+    padding: 122px 0px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .i-m-how-text {
+    width: 324px;
+    font-family: Barlow Semi Condensed;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 32px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+  }
+  .i-m-how-text-two {
+    width: 324px;
+    font-family: Barlow Semi Condensed;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 32px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    margin-left: auto;
+  }
+  .i-m-how-texts {
+    font-family: Barlow Semi Condensed;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 32px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+
+    padding: 287px 0px 0;
+  }
+}
+
+.i-m-characters-container {
+  padding: 64px 20px 0px;
+  margin: auto;
+  width: 375px;
+  height: 886px;
+  background-image: url("/img/6\ CHALLENGE\ &\ COMPETITION\ mob.png");
+}
+.i-m-about-text-charac {
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: right;
+  padding-left: 56px;
+  padding-top: 16px;
+}
+.i-m-characters-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 100px 0px 0;
+  gap: 14px;
+  row-gap: 50px;
+}
+.i-m-characters-item {
+  width: 160px;
+}
+.i-m-characters-text {
+  font-family: Barlow Semi Condensed;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+}
+.i-m-characters-texts {
+  font-family: Barlow Semi Condensed;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+@media screen and (min-width: 1204px) {
+  .i-m-characters-container {
+    padding: 120px 120px 0px;
+    margin: auto;
+    width: 1440px;
+    height: 1073px;
+    background-image: url("/img/6\ CHALLENGE\ &\ COMPETITION.png");
+  }
+  .i-m-about-text-charac {
+    font-family: Barlow Semi Condensed;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: right;
+
+    padding-left: 56px;
+    padding-top: 0px;
+  }
+  .i-m-characters-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 223px 127px 0;
+    gap: 594px;
+    row-gap: 121px;
+  }
+  .i-m-characters-item {
+    width: 160px;
+  }
+  .i-m-characters-text {
+    font-family: Barlow Semi Condensed;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .i-m-characters-texts {
+    font-family: Barlow Semi Condensed;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+}
+
+.i-m-reviews-container {
+  margin: auto;
+  padding: 80px 16px;
+
+  width: 375px;
+}
+.i-m-reviews-title-txt {
+  padding: 0 20px;
+}
+.i-m-reviews-title {
   font-family: Barlow Semi Condensed;
   font-weight: 300;
   font-style: Light;
@@ -756,47 +978,48 @@ a {
   line-height: 150%;
   letter-spacing: 0%;
   text-align: center;
-  color: #b9d4ba;
+  padding: 56px 0 48px;
 }
-.i-m-uniqueness-text {
+.i-m-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+.i-m-reviews-item {
+  border: 1px solid #3b3e41;
+
+  width: 303px;
+  height: 88px;
+  padding-top: 32px;
+  padding-right: 16px;
+  padding-bottom: 32px;
+  padding-left: 16px;
+  border-radius: 16px;
+  border-width: 1px;
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 14px;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 16px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
   text-align: center;
-  padding-top: 16px;
+  text-transform: uppercase;
+  color: #c8c1bc;
 }
 
 @media screen and (min-width: 1204px) {
-  .i-m-uniqueness-container {
+  .i-m-reviews-container {
+    margin: auto;
+    padding: 80px 16px;
+
     width: 1440px;
-    padding: 64px 0px;
   }
-  .i-m-about-text-uni {
-    padding-left: 329px;
-    padding-right: 329px;
+  .i-m-reviews-title-txt {
+    padding: 0 20px;
   }
-  .i-m-uniqueness-list {
-    padding: 48px 219px 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 32px;
-    height: 280px;
-  }
-  .i-m-uniqueness-item {
-    width: 253px;
-    height: 100px;
-  }
-  .i-m-uniqueness-img {
-    width: 200px;
-    height: 225px;
-  }
-  .i-m-uniqueness-text-bold {
+  .i-m-reviews-title {
     font-family: Barlow Semi Condensed;
     font-weight: 300;
     font-style: Light;
@@ -804,278 +1027,25 @@ a {
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
-    text-align: center;
-  }
-  .i-m-uniqueness-text {
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-    text-align: center;
 
-    padding-top: 16px;
-  }
-}
-.i-m-how {
-  margin: auto;
-  background: #0e190f;
-}
-.i-m-how-container {
-  margin: auto;
-  width: 375px;
-  height: 814px;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  background-image: url("/img/how/5.\ FOREST\ ISLANDS\ MAP\ mob.png");
-  padding: 64px 0 54px;
-}
-.i-m-how-text-title {
-  font-family: Barlow Semi Condensed;
-  font-weight: 300;
-  font-style: Light;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  text-align: center;
-  padding: 0 16px;
-}
-.i-m-how-list {
-  padding-top: 32px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  align-items: center;
-}
-
-.i-m-how-img {
-  width: 24px;
-}
-
-@media screen and (min-width: 1204px) {
-  .i-m-how-container {
-    margin: auto;
-    width: 1440px;
-    height: 927px;
-    background-image: url("/img/how/5.\ FOREST\ ISLANDS\ MAP\ .png");
-    padding: 64px 0px 0;
-  }
-  .i-m-how-text-title {
-    font-family: Barlow Semi Condensed;
-    font-weight: 300;
-    font-style: Light;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-    text-align: center;
-    padding: 0;
-  }
-  .i-m-how-list {
-    padding-top: 40px;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    gap: 16px;
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 12px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-  }
-
-  .i-m-how-img {
-    width: 24px;
-  }
-}
-
-.i-m-characters {
-  margin: auto;
-  background: #1d2b1e;
-}
-.i-m-characters-container {
-  padding: 64px 0px 54px;
-  margin: auto;
-  width: 375px;
-}
-.i-m-characters-title-two {
-  padding-left: 16px;
-  padding-right: 16px;
-}
-.i-m-characters-list {
-  display: flex;
-  flex-direction: column;
-  padding: 0px 22px 0;
-  gap: 24px;
-  align-items: center;
-}
-.i-m-characters-text-bold {
-  font-family: Barlow Semi Condensed;
-  font-weight: 300;
-  font-style: Light;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 170%;
-  letter-spacing: 0%;
-  text-align: center;
-}
-.i-m-characters-image {
-  width: 200px;
-}
-.i-m-characters-item {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.i-m-characters-img {
-  width: 24px;
-}
-
-.i-m-characters-text {
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 16px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  width: 328px;
-  height: 56px;
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-  padding: 16px;
-}
-
-@media screen and (min-width: 1204px) {
-  .i-m-characters-container {
-    padding: 64px 0px;
-    margin: auto;
-    width: 1440px;
-  }
-  .i-m-characters-title-two {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-  .i-m-characters-list {
-    display: flex;
-    flex-direction: row;
-    padding: 0px 258px 0;
-    gap: 32px;
-    align-items: center;
-  }
-  .i-m-characters-text-bold {
-    font-family: Barlow Semi Condensed;
-    font-weight: 300;
-    font-style: Light;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 170%;
-    letter-spacing: 0%;
-    text-align: left;
-    width: 331px;
-  }
-
-  .i-m-characters-item {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .i-m-characters-text {
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 150%;
-    letter-spacing: 0%;
-    width: 328px;
-    height: 56px;
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    padding: 16px;
-  }
-}
-
-.i-m-reviews {
-  margin: auto;
-  background: #334934;
-}
-.i-m-reviews-container {
-  margin: auto;
-  padding: 64px 0px 0;
-
-  width: 375px;
-  height: 1022px;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: top;
-  background-image: url("/img/7.\ OFFLINE\ &\ CALM\ PLAY\ mob.png");
-}
-.i-m-reviews-list {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
-  font-size: 16px;
-  leading-trim: NONE;
-  line-height: 170%;
-  letter-spacing: 0%;
-  text-align: center;
-  padding: 0 16px;
-  margin-top: -20px;
-}
-
-@media screen and (min-width: 1204px) {
-  .i-m-reviews-container {
-    margin: auto;
-    padding: 64px 0px;
-
-    width: 1440px;
-    height: 583px;
-
-    background-image: url("/img/7.\ OFFLINE\ &\ CALM\ PLAY.png");
+    padding: 64px 0 48px;
   }
   .i-m-reviews-list {
     display: flex;
     flex-direction: row;
-    align-items: center;
+    justify-content: center;
     gap: 32px;
-    font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 170%;
-    letter-spacing: 0%;
-    text-align: center;
-
-    padding: 0 197px;
-    margin-top: 0px;
+    align-items: center;
   }
-  .i-m-reviews-img {
-    width: 343px;
-    height: 264px;
-    angle: 0 deg;
-    opacity: 1;
-    border-radius: 12px;
+  .i-m-reviews-item {
+    width: 180px;
+    height: 112px;
+
+    padding-top: 32px;
+    padding-right: 16px;
+    padding-bottom: 32px;
+    padding-left: 16px;
+    border-radius: 16px;
     border-width: 1px;
   }
 }
@@ -1198,15 +1168,12 @@ a {
     transition: transform 0.3s ease;
   }
 }
-.i-m-policy-terms {
-  background: #eeeeee;
-}
+
 .i-m-policy-terms-container {
-  padding: 112px 16px 64px;
+  padding: 104px 16px 48px;
   width: 375px;
   margin: auto;
-  background: #eeeeee;
-  color: #0e190f;
+
   font-family: Barlow Semi Condensed;
   font-weight: 400;
   font-style: Regular;
@@ -1220,16 +1187,15 @@ a {
   text-transform: uppercase;
   margin-bottom: 48px;
   font-family: Barlow Semi Condensed;
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 32px;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 24px;
   leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0%;
   text-align: center;
   text-transform: uppercase;
-  color: #5e8160;
-  text-shadow: 1px 2px 0px #334934;
+  color: #d0a465;
 }
 .i-m-policy-terms-container h2 {
   margin: 24px 0 16px;
@@ -1256,21 +1222,21 @@ a {
   }
   .i-m-policy-terms-container h1 {
     font-family: Barlow Semi Condensed;
-    font-weight: 500;
-    font-style: Medium;
-    font-size: 48px;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 32px;
     leading-trim: NONE;
     line-height: 100%;
     letter-spacing: 0%;
     text-align: center;
     text-transform: uppercase;
+
     margin-bottom: 56px;
   }
 }
 
 .i-m-footer-container {
-  width: 375px;
-  padding: 64px 16px 0;
+  padding: 192px 16px 64px;
   margin: auto;
   display: flex;
   flex-direction: column;
@@ -1279,7 +1245,7 @@ a {
   gap: 32px;
   margin: auto;
   width: 375px;
-  height: 469px;
+  height: 418px;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1297,8 +1263,8 @@ a {
   text-decoration: none;
   color: inherit;
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
+  font-weight: 300;
+  font-style: Light;
   font-size: 14px;
   leading-trim: NONE;
   line-height: 150%;
@@ -1312,8 +1278,8 @@ a {
 
 .i-m-footer-copyright {
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
+  font-weight: 300;
+  font-style: Light;
   font-size: 14px;
   leading-trim: NONE;
   line-height: 150%;
@@ -1324,27 +1290,31 @@ a {
   display: none;
 }
 .i-m-footer-img {
-  width: 240px;
-  box-shadow: 2px 2px 2px 0px #999cae4d;
+  width: 220px;
+  background: #eeeeee;
+
+  border-radius: 999px;
+  box-shadow: 1px 1px 1px 0px #eeeeee4d;
+
   transition: all 0.3s ease-in-out;
-  border-radius: 12px;
 }
 
 .i-m-footer-img:hover {
   transform: scale(1.1);
-  box-shadow: 0px 0px 14px 4px #1d2b1e inset;
+  background: #a0daef;
 }
 @media screen and (min-width: 1204px) {
   .i-m-footer-container {
-    padding: 64px 120px 549px;
+    padding: 278px 120px 64px;
     margin: auto;
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
 
-    gap: 165px;
+    gap: 163px;
     margin: auto;
     width: 1440px;
-    height: 677px;
+    height: 398px;
 
     background-image: url("/img/_footer_dskt.png");
   }
@@ -1353,13 +1323,13 @@ a {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 8px;
+    gap: 16px;
   }
 
   .i-m-footer-text {
     font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
+    font-weight: 300;
+    font-style: Light;
     font-size: 16px;
     leading-trim: NONE;
     line-height: 150%;
@@ -1373,12 +1343,12 @@ a {
 
   .i-m-footer-copyright {
     font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
+    font-weight: 300;
+    font-style: Light;
     font-size: 16px;
     leading-trim: NONE;
     line-height: 150%;
-    letter-spacing: 8%;
+    letter-spacing: 0%;
   }
   .i-m-footer-copyright-two {
     display: flex;
@@ -1392,16 +1362,26 @@ a {
   position: fixed;
   bottom: 10px;
   width: 375px;
-  padding: 64px 26px;
-  background: #0e190f;
+  padding: 55px 25px;
+  background: #151515;
+  border: 1px solid;
+
+  border-image-source: linear-gradient(
+    270deg,
+    #151515 0%,
+    #3b3e41 25%,
+    #3b3e41 75%,
+    #151515 100%
+  );
+
   z-index: 1000;
   display: none;
 }
 
 .i-m-cookie-popup-text-two {
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
+  font-weight: 300;
+  font-style: Light;
   font-size: 14px;
   leading-trim: NONE;
   line-height: 150%;
@@ -1424,13 +1404,14 @@ a {
   background-color: transparent;
   border-bottom: 1px solid #eeeeee;
   font-family: Barlow Semi Condensed;
-  font-weight: 400;
-  font-style: Regular;
+  font-weight: 300;
+  font-style: Light;
   font-size: 12px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
   text-align: center;
+
   color: #eeeeee;
   text-transform: uppercase;
   padding-top: 8px;
@@ -1464,8 +1445,8 @@ a {
 
   .i-m-cookie-popup-text-two {
     font-family: Barlow Semi Condensed;
-    font-weight: 400;
-    font-style: Regular;
+    font-weight: 300;
+    font-style: Light;
     font-size: 14px;
     leading-trim: NONE;
     line-height: 150%;
