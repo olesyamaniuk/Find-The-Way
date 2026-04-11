@@ -1,5 +1,5 @@
 $(function () {
-  $(".i-m-why-list").slick({
+  $(".o-q-why-list").slick({
     infinite: true,
     slidesToShow: 1,
     slidesToScroll: 1,
@@ -10,12 +10,12 @@ $(function () {
     dots: false,
     centerMode: true,
     cssEase: "linear",
-    prevArrow: ".i-m-why-list-left",
-    nextArrow: ".i-m-why-list-right",
+    prevArrow: ".o-q-why-list-left",
+    nextArrow: ".o-q-why-list-right",
   });
 });
 $(function () {
-  $(".i-m-uniqueness-list").slick({
+  $(".o-q-uniqueness-list").slick({
     infinite: true,
     slidesToShow: 1,
     slidesToScroll: 1,
@@ -26,7 +26,7 @@ $(function () {
     dots: false,
     centerMode: true,
     cssEase: "linear",
-    prevArrow: ".i-m-uniqueness-list-left",
-    nextArrow: ".i-m-uniqueness-list-right",
+    prevArrow: ".o-q-uniqueness-list-left",
+    nextArrow: ".o-q-uniqueness-list-right",
   });
 });
